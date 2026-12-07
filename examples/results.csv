@@ -1,0 +1,14 @@
+# Python 3.13.5, GIL enabled: True, cpus: 16, tasks: 8, workers: 8
+mechanism,workload,seconds
+sequential,cpu,1.989
+sequential,io,4.003
+threading,cpu,1.954
+threading,io,0.520
+multiprocessing,cpu,0.968
+multiprocessing,io,1.156
+ThreadPoolExecutor,cpu,2.668
+ThreadPoolExecutor,io,0.504
+ProcessPoolExecutor,cpu,0.939
+ProcessPoolExecutor,io,1.191
+asyncio,cpu,2.472
+asyncio,io,0.513
